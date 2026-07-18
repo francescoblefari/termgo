@@ -1,0 +1,13 @@
+services:
+  termgo:
+    build: .
+    ports:
+      - "8080:8080"
+      - "9999:9999"
+    environment:
+      DOMAIN_NAME: localhost
+      HTTP_PORT: 8080
+      TCP_PORT: 9999
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

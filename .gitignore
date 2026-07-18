@@ -1,0 +1,5 @@
+/httpserver
+/termgo
+/data/*
+!/data/.gitkeep
+.claude
